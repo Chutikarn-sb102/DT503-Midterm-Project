@@ -1,0 +1,193 @@
+
+body {font-family: 'Montserrat', sans-serif; background: #ffffff; color: #000; margin: 0;}
+
+/* navbar */
+.nav-spacer {height: 170px;}
+
+.navebar-fixed-custome {z-index: 9999; border-bottom: 2px solid #e6e6e6; box-shadow: none;}
+
+.logo {font-size: 40px; font-weight: 800; letter-spacing: 1px; margin: 0; line-height: 1; 
+display: inline-block;}
+
+.logo .dot {color: #000; font-size: 40px; margin-left: 4px;}
+
+.header-dot {position: absolute; right: -18px; top: -8px; width: 16px; height: 16px;
+background: #FFD100; border-radius: 50%; display: inline-block;}
+
+.small-title {font-size: 12px;  letter-spacing: 2px; color: #0066FF; margin-top: 6px;}
+
+/* nav menu */
+
+.nav-link {color: #000 !important; font-weight: 600; font-size: 15px; padding: 8px 20px !important;}
+.active-menu { background: #000; color: #fff !important; border-radius: 30px; padding: 6px 18px !important;}
+
+/* Portfolio */
+
+.portfolio-label {background: #0066FF; color: #fff; font-size: 20px; font-weight: 700;
+padding: 8px 25px; display: inline-block; transform: rotate(-2deg); margin-top: 8px;}
+
+.portfolio-img { max-width: 260px;}
+
+.intro-text {font-size: 17px; font-weight: 400; color: #555;}
+
+.section-line {margin: 28px auto; width: 95%; border-top: 2px solid #000;}
+
+.section-title {font-size: 28px; font-weight: 800; letter-spacing: 0.5px;}
+
+.blue-dot {height: 12px; width: 12px; background: #0066FF; border-radius: 50%; display: inline-block;
+margin-right: 10px; vertical-align: middle; }
+
+.profile-photo {width: 100%; max-width: 320px; display: block;}
+
+/* about tag */
+.about-tag { background: #FFD100; padding: 6px 12px; font-weight: 700; display: inline-block;}
+
+.about-text {font-size: 15px; line-height: 1.7; color: #333;}
+
+.sub-title {font-size: 16px; font-weight: 700; letter-spacing: 0.2px;}
+
+/* divider (thin grey line under headings like in image) */
+.divider {height: 2px; background: linear-gradient(90deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.3) 100%);
+border-radius: 2px;}
+
+.exp-item strong {font-size: 15px;}
+.exp-detail {color: #8a8a8a; font-size: 13px; letter-spacing: 0.3px;}
+
+/* tag boxes */
+.tag-box-wrap { display:flex; flex-wrap:wrap; gap:8px; }
+.tag-box {border: 2px solid #000; padding: 6px 10px; display: inline-block; font-size: 12px;
+font-weight: 700; background: #fff;}
+
+
+/* Footer */
+.site-footer {border-top: 2px solid black; background: white;}
+
+.footer-left {font-weight: 700; font-size: 14px;}
+
+.footer-right {display: flex; align-items: center; gap: 18px;}
+
+/* Social icons */
+.social-item img {width: 22px; height: 22px; display: block; cursor: pointer;
+transition: 0.2s ease;}
+
+.social-item img:hover {transform: scale(1.15);opacity: 0.7;}
+
+/* ============ WORK PAGE ============ */
+
+/* ------------------------------
+   SELECTED WORK TITLE 
+------------------------------ */
+.work-title {font-size: 60px; font-weight: 800; line-height: 1.05;}
+
+.work-title-line {width: 80px; height: 6px; background: #4A66FF; border-radius: 12px;}
+
+/* ------------------------------
+   FILTER TABS
+------------------------------ */
+.filter-tab {border: 2px solid #D9D9D9;padding: 6px 20px; font-weight: 700; font-size: 13px;
+cursor: pointer; background: #fff;}
+
+.filter-tab.active {background: #000; color: #fff; border-color: #000;}
+
+/* ------------------------------
+   SHOWCASE WORK 
+------------------------------ */
+.work-card {padding-bottom: 10px;}
+
+.work-img {width: 100%;display: block;}
+
+.card-info {margin-top: 10px; padding: 0 10px; display: flex; justify-content: space-between;
+align-items: center;}
+
+.work-name {font-size: 17px;font-weight: 800;margin-bottom: 0;}
+
+.work-cat {font-size: 13px; color: #555; margin-top: 2px;}
+
+.work-year {font-size: 12px; border: 2px solid #000; border-radius: 20px; padding: 2px 10px;
+font-weight: 700;}
+
+/* ================= CONTACT PAGE ================= */
+
+.contact-wrapper {margin-bottom: 80px;}
+
+.contact-title {font-size: 74px; font-weight: 800; line-height: 1;}
+
+.contact-desc {font-size: 16px; color: #6a6a6a; max-width: 420px;}
+
+.info-icon-img {width: 34px;}
+
+.info-label {font-size: 12px; font-weight: 700; color: #9b9b9b; letter-spacing: 0.8px;}
+
+.info-value {font-size: 17px; font-weight: 700;}
+
+/* right form box */
+
+.contact-form-box {background: #fff; border: 3px solid #000; padding: 40px 35px 45px;
+position: relative; box-shadow: 8px 8px 0px #000; border-radius: 2px;}
+
+/* blue tape */
+.blue-label {width: 150px; height: 26px; background: #0066ff; position: absolute;
+top: -15px; left: 50%; transform: translateX(-50%) rotate(-2deg);}
+
+/* input labels */
+.form-label {font-size: 12px; font-weight: 700; color: #5a5a5a;}
+
+/* input field style */
+.contact-input {background: #f3f3f3; border: none; border-radius: 5px; padding: 12px 14px;
+font-size: 14px; height: 48px;}
+
+.message-box { height: 70px; resize: none; overflow-y: auto;}
+
+/* send button */
+.send-btn {width: 100%; border: none; background: #000; color: #fff; padding: 16px;
+font-size: 15px; font-weight: 800; letter-spacing: 0.5px; border-radius: 3px;}
+
+.send-btn:hover { opacity: 0.85;}
+
+
+/* Footer */
+.site-footer { border-top: 2px solid #000; border-bottom: 6px solid #e6e6e6; 
+margin-top: 24px; background: #fff;}
+
+.site-footer .footer-left {font-weight: 700; font-size: 13px;}
+
+.site-footer .footer-right .social {display: inline-block; margin-left: 12px;
+padding: 6px 8px; border: 1px solid #ddd; border-radius: 6px; font-size: 13px; color: #444;}
+
+/* ---------- Responsive tweaks ---------- */
+@media (max-width: 991px) {
+    .nav-spacer { height: 200px; }
+    .portfolio-img { max-width: 260px; }
+    .header-dot { right: -12px; top: -6px; width:12px; height:12px; }
+    .work-title {font-size: 62px;}
+
+    .work-title-line { width: 70px;}
+
+    .work-grid {grid-template-columns: repeat(2, 1fr); gap: 28px;}
+
+    .tag-box {padding: 5px 18px; font-size: 13px;}
+
+    .contact-title {font-size: 60px;}
+    .contact-form-box {margin-top: 30px;}
+}
+
+@media (max-width: 576px) {
+    .logo { font-size: 32px; }
+    .nav-spacer { height: 120px; }
+    .portfolio-img { max-width: 200px; }
+    .section-line { width: 100%; }
+
+    .work-title {font-size: 48px; margin-bottom: 28px;}
+
+    .work-title-line {width: 60px;margin-bottom: 16px;}
+    .filter-row {justify-content: flex-start; flex-wrap: wrap;
+    gap: 10px;width: 100%;}
+
+    .tag-box {margin: 0;white-space: nowrap;}
+    .work-grid {grid-template-columns: 1fr;gap: 22px;}
+
+    .work-card-title {font-size: 18px;}
+
+    .contact-title {font-size: 48px;}
+    .blue-label {width: 130px; height: 22px;}
+}
